@@ -10,7 +10,7 @@
       本地调试：<code>npm run dev:example</code>
     </div>
     <p>
-      <a href="https://gitee.com/byte-scheduler/schema-table-form" target="_blank">Git: schema-table-form</a>
+      <a href="https://gitee.com/antfl/schema-table-form" target="_blank">Git: schema-table-form</a>
     </p>
     <p>
       <a href="https://www.npmjs.com/package/schema-table-form" target="_blank">NPM: schema-table-form</a>

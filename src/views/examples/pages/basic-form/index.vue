@@ -174,11 +174,11 @@ const formItems = computed<FormItemConfig[]>(() => {
   ]
 })
 
-const spriteFormsRef = ref()
+const formRef = ref()
 
 /**提交表单*/
 const submitForm = () => {
-  spriteFormsRef.value.validate().then(() => {
+  formRef.value.validate().then(() => {
     ElMessage.success('操作成功')
   }).catch((error: any) => {
     console.log('error=>', error)
@@ -193,13 +193,13 @@ const onFormChange = (data: any) => {
 
 /**重置表单*/
 const restForm = () => {
-  spriteFormsRef.value.resetFields()
+  formRef.value.resetFields()
 }
 </script>
 
 <template>
   <SchemaForm
-      ref="spriteFormsRef"
+      ref="formRef"
       :config="formConfig"
       :form-items="formItems"
       v-model:model="formState"
