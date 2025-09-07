@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import {reactive, ref} from 'vue';
-import {isFunction, isUndefined, omit} from "lodash"
+import {isFunction, isUndefined, omit} from "lodash-es"
 import type {FormConfig, FormItemConfig, FormItemChangeParams} from "@/types/schema"
 import type {FormInstance} from "element-plus"
 import type {ValidateFieldsError} from "async-validator"

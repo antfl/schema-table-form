@@ -1,6 +1,6 @@
 import {computed, ref} from "vue"
 
-import {isArray, isEqual, isFunction, isNull, isUndefined} from "lodash"
+import {isArray, isEqual, isFunction, isNull, isUndefined} from "lodash-es"
 import type {FormItemProps} from "@/types/schema"
 import {DisplayMode} from "@/enums"
 

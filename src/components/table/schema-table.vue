@@ -7,7 +7,7 @@ import {
   TABLE_ROW_VALUE_KEY
 } from "@/constants"
 import type {CellChangeParams, ColumnItem, TableConfig} from "@/types/schema"
-import {isFunction, isString, isUndefined, omit} from "lodash"
+import {isFunction, isString, isUndefined, omit} from "lodash-es"
 import {reactive, ref} from "vue"
 import "@/style/base.css"
 import type {ValidateFieldsError} from "async-validator"
