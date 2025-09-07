@@ -1,41 +1,15 @@
-# 安装 SchemaFormTable 🍀
+# SchemaTableForm 🍀
 
-```vue
-npm install schema-form-table 
-```
+# 演示地址
 
-# 使用 SchemaFormTable 🍉
+https://schema-table-form.byteout.cn
 
->介绍：SchemaFormTable 分为全局引入和按需引入，是一款基于 Vue3 与 TypeScript 的声明式动态表单、表格组件，通过简洁的 JavaScript 对象配置，快速实现复杂业务场景的表单字段联动（显隐、禁用、类型切换）与数据表格渲染。无缝集成 Element Plus 设计规范，支持插槽深度自定义，助力开发者告别重复代码。
 
-## 全局引入 🍏
+# 使用 SchemaTableForm 🍉
 
-在 main.ts 中写入一下代码，因为 SchemaFormTable 的组件是基于 [element-plus](https://element-plus.org/zh-CN/) 开发的，所以在引入之前
-element-plus 也必须引入。
+>介绍：SchemaFormTable 是基于 Vue3 与 TypeScript 的声明式动态表单、表格组件，通过简洁的 JavaScript 对象配置，快速实现复杂业务场景的表单字段联动（显隐、禁用、类型切换）与数据表格渲染。无缝集成 Element Plus 设计规范，支持插槽深度自定义，助力开发者告别重复代码。
 
-```javascript
-import {createApp} from 'vue'
-import ElementPlus from 'element-plus'
-import zhCn from 'element-plus/es/locale/lang/zh-cn'
-import 'element-plus/dist/index.css'
-
-import App from './App.vue'
-
-import SchemaFormTable from 'schema-table-form'
-
-const app = createApp(App)
-app.use(ElementPlus, {
-    locale: zhCn,
-})
-
-app.use(SchemaFormTable)
-app.mount('#app')
-
-```
-
-## 按需引入（SchemaForm） 🍅
-
-在需要使用 SchemaFormTable 的组件中引入 SchemaForm
+## SchemaForm 🍅
 
 ```html
 <script setup lang="ts">
@@ -259,9 +233,7 @@ app.mount('#app')
 </style>
 ```
 
-## 按需引入（SchemaTable）🍔
-
-在需要使用 SchemaFormTable 的组件中引入 SchemaTable
+## SchemaTable 🍔
 
 ```html
 <script setup lang="ts">
