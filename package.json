@@ -22,7 +22,6 @@
     "@vue/tsconfig": "^0.7.0",
     "typescript": "^5.8.2",
     "vite": "6.3.4",
-    "vite-plugin-dts": "^4.4.0",
     "vue-tsc": "^2.2.0"
   }
 }
