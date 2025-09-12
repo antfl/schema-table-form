@@ -2,12 +2,12 @@
 
 # 演示地址
 
-https://schema-table-form.byteout.cn
+https://formo.byteout.cn
 
 
-# 使用 SchemaTableForm 🍉
+# 使用 formo🍉
 
->介绍：SchemaFormTable 是基于 Vue3 与 TypeScript 的声明式动态表单、表格组件，通过简洁的 JavaScript 对象配置，快速实现复杂业务场景的表单字段联动（显隐、禁用、类型切换）与数据表格渲染。无缝集成 Element Plus 设计规范，支持插槽深度自定义，助力开发者告别重复代码。
+>介绍：formo 是基于 Vue3 与 TypeScript 的声明式动态表单、表格组件，通过简洁的 JavaScript 对象配置，快速实现复杂业务场景的表单字段联动（显隐、禁用、类型切换）与数据表格渲染。无缝集成 Element Plus 设计规范，支持插槽深度自定义，助力开发者告别重复代码。
 
 ## SchemaForm 🍅
 
